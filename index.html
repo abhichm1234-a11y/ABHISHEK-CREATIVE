@@ -351,14 +351,13 @@
 
     .video-card {
       min-width: 0;
-      opacity: 0;
-      transform: translateY(35px);
-      transition: opacity .7s ease, transform .7s ease;
+      opacity: 1;
+      transform: none;
     }
 
     .video-card.visible {
       opacity: 1;
-      transform: translateY(0);
+      transform: none;
     }
 
     .video-card:nth-child(even) {
@@ -854,7 +853,7 @@
     });
 
     // Scroll reveal animation
-    const revealElements = document.querySelectorAll(".reveal, .video-card");
+    const revealElements = document.querySelectorAll(".reveal");
 
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
